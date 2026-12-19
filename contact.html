@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us & Grievance Officer | VEXORA by N-VORTEX</title>
+  <meta name="description" content="Official VEXORA (N-VORTEX) Privacy Policy, Terms of Service, EULA, Refund Policy, and Grievance Redressal documentation." />
+  <style>
+:root {
+  --bg-deep: #041524;
+  --bg-mid: #08273e;
+  --glass: rgba(12, 42, 66, 0.72);
+  --glass-border: rgba(135, 194, 212, 0.25);
+  --cyan: #87c2d4;
+  --mint: #79b89c;
+  --gold: #f6d58e;
+  --text: #eef6fa;
+  --muted: #a9c4d4;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+  background: radial-gradient(circle at 15% 10%, #0d3a57 0%, var(--bg-deep) 55%, #020c16 100%);
+  color: var(--text);
+  line-height: 1.72;
+  min-height: 100vh;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  background: rgba(4, 21, 36, 0.85);
+  border-bottom: 1px solid var(--glass-border);
+}
+.nav-wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 18px;
+}
+.brand-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #0d3b59, #1b6582);
+  border: 1px solid rgba(135, 194, 212, 0.5);
+  font-size: 13px;
+  color: var(--cyan);
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+nav a:hover, nav a.active {
+  color: #fff;
+  background: rgba(135, 194, 212, 0.14);
+  border-color: var(--glass-border);
+}
+main {
+  max-width: 980px;
+  margin: 28px auto 64px;
+  padding: 0 18px;
+}
+.hero-card, .glass-card {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 22px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+}
+.hero-card h1 {
+  margin: 0 0 10px;
+  font-size: clamp(22px, 3.6vw, 32px);
+  line-height: 1.25;
+  background: linear-gradient(90deg, #ffffff, var(--cyan), var(--mint));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+.meta-pill {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(135, 194, 212, 0.2);
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 13px;
+}
+.meta-pill strong {
+  display: block;
+  color: var(--cyan);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+.notice {
+  background: rgba(246, 213, 142, 0.08);
+  border-left: 4px solid var(--gold);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin: 18px 0;
+  font-size: 13.5px;
+  color: #f9efd4;
+}
+h2 {
+  color: var(--cyan);
+  font-size: 21px;
+  margin: 26px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(135, 194, 212, 0.2);
+}
+h3 {
+  color: var(--mint);
+  font-size: 16.5px;
+  margin: 20px 0 8px;
+}
+h4 {
+  color: var(--gold);
+  font-size: 14.5px;
+  margin: 14px 0 6px;
+}
+p, li {
+  color: #ddebf3;
+  font-size: 14.5px;
+}
+ul, ol {
+  padding-left: 22px;
+}
+li { margin-bottom: 7px; }
+a { color: var(--cyan); }
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+.plan-box {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 18px;
+}
+.plan-box .price {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--gold);
+  margin: 6px 0;
+}
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13.5px;
+  color: #041524;
+  background: linear-gradient(135deg, var(--cyan), var(--mint));
+}
+.btn.secondary {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--glass-border);
+}
+footer {
+  border-top: 1px solid var(--glass-border);
+  padding: 26px 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  background: rgba(2, 12, 22, 0.7);
+}
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+.footer-links a { color: var(--cyan); text-decoration: none; }
+code {
+  background: rgba(135, 194, 212, 0.14);
+  padding: 2px 6px;
+  border-radius: 6px;
+  color: #bfe9f7;
+  font-size: 13px;
+}
+@media (max-width: 600px) {
+  .hero-card, .glass-card { padding: 18px; }
+}
+</style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">VN</span>
+        <span>VEXORA</span>
+      </a>
+      <nav>
+        <a href="index.html" class="">Overview & Full Legal</a>
+<a href="privacy.html" class="">Privacy Policy</a>
+<a href="terms.html" class="">Terms & EULA</a>
+<a href="refund.html" class="">Refund & Delivery</a>
+<a href="contact.html" class="active">Contact & Grievance</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    
+<section class="hero-card">
+  <h1>Contact Us &amp; Statutory Grievance Redressal</h1>
+  <p>Official support, Razorpay billing assistance, legal notices, and IT Rules 2021 / DPDP Act 2023 Grievance Officer contact details for VEXORA (N-VORTEX).</p>
+  
+<div class="meta-grid">
+  <div class="meta-pill"><strong>Application</strong>VEXORA (Android / P2P &amp; Encrypted Vault)</div>
+  <div class="meta-pill"><strong>Brand / Proprietor</strong>N-VORTEX (Founder: Navin Dave)</div>
+  <div class="meta-pill"><strong>Effective / Updated</strong>December 19, 2026</div>
+  <div class="meta-pill"><strong>Legal &amp; Grievance Email</strong><a href="mailto:xndave7@gmail.com">xndave7@gmail.com</a></div>
+  <div class="meta-pill"><strong>Governing Jurisdiction</strong>Gujarat, Republic of India</div>
+</div>
+<div class="notice">
+  <strong>IMPORTANT LEGAL NOTICE — READ CAREFULLY BEFORE INSTALLING, ACCESSING, OR USING VEXORA:</strong><br/>
+  BY DOWNLOADING, INSTALLING, REGISTERING FOR, ACCESSING, OR USING THE VEXORA APPLICATION OR ANY ASSOCIATED SERVICE, YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD, AND IRREVOCABLY AGREED TO BE LEGALLY BOUND BY BOTH <strong>PART I (PRIVACY POLICY)</strong> AND <strong>PART II (TERMS AND CONDITIONS, END-USER LICENSE AGREEMENT, ACCEPTABLE USE POLICY, PAYMENT TERMS, DISCLAIMERS, LIMITATION OF LIABILITY, AND INDEMNIFICATION)</strong>. IF YOU DO NOT AGREE WITH ANY PROVISION IN ITS ENTIRETY, YOU MUST IMMEDIATELY CEASE ALL USE OF VEXORA, DECLINE REGISTRATION, AND UNINSTALL THE APPLICATION FROM YOUR DEVICE.
+</div>
+
+</section>
+<section class="glass-card">
+  <h2>Official Support &amp; Business Details</h2>
+  <ul>
+    <li><strong>Entity / Brand:</strong> N-VORTEX (Proprietor: Navin Dave)</li>
+    <li><strong>Product / App:</strong> VEXORA — Private P2P Messaging, File Transfer &amp; Encrypted Vault</li>
+    <li><strong>Support, Billing &amp; Legal Email:</strong> <a href="mailto:xndave7@gmail.com">xndave7@gmail.com</a></li>
+    <li><strong>Operating Location:</strong> Gujarat, India</li>
+    <li><strong>Support Hours:</strong> Monday to Saturday, 10:00 AM – 6:00 PM IST</li>
+  </ul>
+  <p>For billing queries, please mention your registered Gmail address, VX-ID, and Razorpay Order/Payment ID so we can resolve your request swiftly.</p>
+</section>
+
+<section class="glass-card" id="grievance">
+  <h2>28. Statutory Grievance Redressal Officer &amp; Official Contact (IT Rules 2021 &amp; DPDP Act 2023)</h2>
+  <p>In compliance with Rule 3(2) of the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 and the Digital Personal Data Protection Act, 2023, Users, rightsholders, payment customers, and lawful authorities may contact our designated Grievance Officer:</p>
+  <ul>
+    <li><strong>Business / Brand Name:</strong> N-VORTEX (Product: VEXORA)</li>
+    <li><strong>Grievance Officer &amp; Proprietor:</strong> Navin Dave</li>
+    <li><strong>Designation:</strong> Grievance Redressal Officer &amp; Founder — VEXORA Platform</li>
+    <li><strong>Official Email:</strong> <a href="mailto:xndave7@gmail.com">xndave7@gmail.com</a></li>
+    <li><strong>Operating Region / Jurisdiction:</strong> Gujarat, Republic of India</li>
+    <li><strong>Acknowledgment Timeline:</strong> Within 24 hours of receiving a valid written complaint</li>
+    <li><strong>Resolution Timeline:</strong> Within 15 calendar days (and within 24–72 hours for urgent statutory requests regarding non-consensual intimate imagery or CSAM under IT Rules 2021)</li>
+  </ul>
+  <p><strong>Mandatory Grievance Details:</strong> Include (1) your full name and verifiable email; (2) the relevant VX-ID, Razorpay Order/Payment ID, or timestamp; (3) factual description &amp; screenshots; and (4) a good-faith accuracy declaration.</p>
+</section>
+
+
+  </main>
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="refund.html">Cancellation, Refund &amp; Delivery Policy</a>
+      <a href="contact.html">Contact Us / Grievance Officer</a>
+    </div>
+    <div>&copy; 2026 N-VORTEX (Proprietor: Navin Dave). All Rights Reserved. | Gujarat, Republic of India | Support: <a href="mailto:xndave7@gmail.com">xndave7@gmail.com</a></div>
+  </footer>
+</body>
+</html>

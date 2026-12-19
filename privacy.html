@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | VEXORA by N-VORTEX</title>
+  <meta name="description" content="Official VEXORA (N-VORTEX) Privacy Policy, Terms of Service, EULA, Refund Policy, and Grievance Redressal documentation." />
+  <style>
+:root {
+  --bg-deep: #041524;
+  --bg-mid: #08273e;
+  --glass: rgba(12, 42, 66, 0.72);
+  --glass-border: rgba(135, 194, 212, 0.25);
+  --cyan: #87c2d4;
+  --mint: #79b89c;
+  --gold: #f6d58e;
+  --text: #eef6fa;
+  --muted: #a9c4d4;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+  background: radial-gradient(circle at 15% 10%, #0d3a57 0%, var(--bg-deep) 55%, #020c16 100%);
+  color: var(--text);
+  line-height: 1.72;
+  min-height: 100vh;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  background: rgba(4, 21, 36, 0.85);
+  border-bottom: 1px solid var(--glass-border);
+}
+.nav-wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 18px;
+}
+.brand-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #0d3b59, #1b6582);
+  border: 1px solid rgba(135, 194, 212, 0.5);
+  font-size: 13px;
+  color: var(--cyan);
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+nav a:hover, nav a.active {
+  color: #fff;
+  background: rgba(135, 194, 212, 0.14);
+  border-color: var(--glass-border);
+}
+main {
+  max-width: 980px;
+  margin: 28px auto 64px;
+  padding: 0 18px;
+}
+.hero-card, .glass-card {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 22px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+}
+.hero-card h1 {
+  margin: 0 0 10px;
+  font-size: clamp(22px, 3.6vw, 32px);
+  line-height: 1.25;
+  background: linear-gradient(90deg, #ffffff, var(--cyan), var(--mint));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+.meta-pill {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(135, 194, 212, 0.2);
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 13px;
+}
+.meta-pill strong {
+  display: block;
+  color: var(--cyan);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+.notice {
+  background: rgba(246, 213, 142, 0.08);
+  border-left: 4px solid var(--gold);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin: 18px 0;
+  font-size: 13.5px;
+  color: #f9efd4;
+}
+h2 {
+  color: var(--cyan);
+  font-size: 21px;
+  margin: 26px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(135, 194, 212, 0.2);
+}
+h3 {
+  color: var(--mint);
+  font-size: 16.5px;
+  margin: 20px 0 8px;
+}
+h4 {
+  color: var(--gold);
+  font-size: 14.5px;
+  margin: 14px 0 6px;
+}
+p, li {
+  color: #ddebf3;
+  font-size: 14.5px;
+}
+ul, ol {
+  padding-left: 22px;
+}
+li { margin-bottom: 7px; }
+a { color: var(--cyan); }
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+.plan-box {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 18px;
+}
+.plan-box .price {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--gold);
+  margin: 6px 0;
+}
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13.5px;
+  color: #041524;
+  background: linear-gradient(135deg, var(--cyan), var(--mint));
+}
+.btn.secondary {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--glass-border);
+}
+footer {
+  border-top: 1px solid var(--glass-border);
+  padding: 26px 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  background: rgba(2, 12, 22, 0.7);
+}
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+.footer-links a { color: var(--cyan); text-decoration: none; }
+code {
+  background: rgba(135, 194, 212, 0.14);
+  padding: 2px 6px;
+  border-radius: 6px;
+  color: #bfe9f7;
+  font-size: 13px;
+}
+@media (max-width: 600px) {
+  .hero-card, .glass-card { padding: 18px; }
+}
+</style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">VN</span>
+        <span>VEXORA</span>
+      </a>
+      <nav>
+        <a href="index.html" class="">Overview & Full Legal</a>
+<a href="privacy.html" class="active">Privacy Policy</a>
+<a href="terms.html" class="">Terms & EULA</a>
+<a href="refund.html" class="">Refund & Delivery</a>
+<a href="contact.html" class="">Contact & Grievance</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    
+<section class="hero-card">
+  <h1>VEXORA — Comprehensive Privacy Policy</h1>
+  <p>Official Privacy Policy for Google Play Store, Razorpay KYC Verification, IT Act 2000, IT Rules 2021, and DPDP Act 2023 compliance.</p>
+  
+<div class="meta-grid">
+  <div class="meta-pill"><strong>Application</strong>VEXORA (Android / P2P &amp; Encrypted Vault)</div>
+  <div class="meta-pill"><strong>Brand / Proprietor</strong>N-VORTEX (Founder: Navin Dave)</div>
+  <div class="meta-pill"><strong>Effective / Updated</strong>December 19, 2026</div>
+  <div class="meta-pill"><strong>Legal &amp; Grievance Email</strong><a href="mailto:xndave7@gmail.com">xndave7@gmail.com</a></div>
+  <div class="meta-pill"><strong>Governing Jurisdiction</strong>Gujarat, Republic of India</div>
+</div>
+<div class="notice">
+  <strong>IMPORTANT LEGAL NOTICE — READ CAREFULLY BEFORE INSTALLING, ACCESSING, OR USING VEXORA:</strong><br/>
+  BY DOWNLOADING, INSTALLING, REGISTERING FOR, ACCESSING, OR USING THE VEXORA APPLICATION OR ANY ASSOCIATED SERVICE, YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD, AND IRREVOCABLY AGREED TO BE LEGALLY BOUND BY BOTH <strong>PART I (PRIVACY POLICY)</strong> AND <strong>PART II (TERMS AND CONDITIONS, END-USER LICENSE AGREEMENT, ACCEPTABLE USE POLICY, PAYMENT TERMS, DISCLAIMERS, LIMITATION OF LIABILITY, AND INDEMNIFICATION)</strong>. IF YOU DO NOT AGREE WITH ANY PROVISION IN ITS ENTIRETY, YOU MUST IMMEDIATELY CEASE ALL USE OF VEXORA, DECLINE REGISTRATION, AND UNINSTALL THE APPLICATION FROM YOUR DEVICE.
+</div>
+
+</section>
+
+<section class="glass-card" id="part-1">
+  <h2>PART I: COMPREHENSIVE PRIVACY POLICY</h2>
+
+  <h3>1. Preamble, Privacy-First Architecture, and Scope of Application</h3>
+  <p><strong>1.1 Commitment to Privacy-by-Design.</strong> N-VORTEX ("Operator," "we," "us," or "our") owns, develops, and operates the VEXORA software platform ("VEXORA" or the "Platform"). VEXORA is engineered from the ground up as a privacy-centric, zero-phone-number, peer-to-peer ("P2P") messaging, direct file-transfer, and local device encryption utility. This Privacy Policy governs the collection, minimal metadata handling, local on-device storage, ephemeral signaling, third-party payment verification, security telemetry, retention, and deletion of data when any individual ("User," "you," or "your") interacts with VEXORA on any Android or compatible device.</p>
+  <p><strong>1.2 Statutory Alignment.</strong> This Privacy Policy is published in compliance with, and structured to align with, the Information Technology Act, 2000 ("IT Act"), the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 ("SPDI Rules"), the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 ("IT Rules 2021"), and the Digital Personal Data Protection Act, 2023 ("DPDP Act") of the Republic of India, together with internationally recognized baseline privacy principles including the European Union General Data Protection Regulation ("GDPR") and the California Consumer Privacy Act / California Privacy Rights Act ("CCPA/CPRA") to the extent applicable to international Users.</p>
+  <p><strong>1.3 Scope Limitation.</strong> This Privacy Policy applies solely to information handled directly by VEXORA and its authorized backend endpoints. It does not apply to independent third-party websites, mobile operating systems, third-party keyboards (Input Method Editors), payment gateways, internet service providers ("ISPs"), Wi-Fi routers, or external links that Users may share or access independently while using VEXORA. N-VORTEX exercises no control over, and assumes zero legal responsibility for, the privacy practices, logging mechanisms, or data security of any third-party entity or device manufacturer.</p>
+  <p><strong>1.4 Voluntary Consent and Right to Decline.</strong> Your installation and use of VEXORA constitute your free, specific, informed, unconditional, and unambiguous consent to the processing of minimal account, signaling, subscription, and security metadata strictly as described herein. If you do not consent to these practices, your sole and exclusive remedy is to refrain from creating an account and to uninstall VEXORA immediately.</p>
+
+  <h3>2. Definitions and Interpretation</h3>
+  <p>For the purposes of both Part I (Privacy Policy) and Part II (Terms and Conditions), the following capitalized terms shall carry the meanings assigned to them below, whether used in the singular or plural:</p>
+  <ul>
+    <li><strong>2.1 "Account"</strong> means the unique user profile created on VEXORA using a verified Gmail address and assigned a unique alphanumeric identifier prefixed with <code>VX-</code> (a "VX-ID").</li>
+    <li><strong>2.2 "AES-256-GCM Local Vault"</strong> means the on-device encrypted storage container embedded within VEXORA that encrypts User-selected files locally on the User's hardware using Advanced Encryption Standard (256-bit Galois/Counter Mode) keys that never leave the User's device.</li>
+    <li><strong>2.3 "Decoy PIN"</strong> means the secondary 4-digit Personal Identification Number optionally configured by a User to open an empty or separate decoy interface while keeping real locally encrypted vault files hidden.</li>
+    <li><strong>2.4 "End-to-End Encryption" ("E2E")</strong> means cryptographic protection applied to communications and local data such that encryption keys reside exclusively on participating User devices and are never transmitted to, stored by, or readable by N-VORTEX.</li>
+    <li><strong>2.5 "Ephemeral Signaling Data"</strong> means temporary, short-lived technical handshake packets—including WebRTC Session Description Protocol ("SDP") offers, SDP answers, transfer request identifiers, and connection status flags—briefly cached to establish direct peer-to-peer connections between User A and User B.</li>
+    <li><strong>2.6 "Intermediary"</strong> carries the statutory meaning ascribed to it under Section 2(1)(w) of the Information Technology Act, 2000, designating a passive technical conduit that receives, stores, or transmits electronic records on behalf of Users without initiating, selecting receivers for, or modifying User content.</li>
+    <li><strong>2.7 "Message Request"</strong> means an initial connection solicitation sent by one User to another User via VX-ID under VEXORA's consent-based inbox architecture, which remains quarantined until the recipient explicitly taps <strong>Accept</strong> or <strong>Block</strong>.</li>
+    <li><strong>2.8 "Peer-to-Peer" ("P2P") Transfer</strong> means direct device-to-device streaming of files, audio, or video between User devices via local Wi-Fi/Hotspot QR scanning or remote WebRTC data channels without storing file payloads on N-VORTEX servers.</li>
+    <li><strong>2.9 "Personal Data"</strong> means any data about an individual who is identifiable by or in relation to such data, as defined under the DPDP Act, 2023.</li>
+    <li><strong>2.10 "Security Shield"</strong> means VEXORA's automated anti-tamper, root-detection, brute-force monitoring, and cryptographic verification routines designed to detect suspicious device environments or unauthorized account activity.</li>
+    <li><strong>2.11 "User Content"</strong> means any text message, voice note, photograph, video, APK, document, link, reaction, 24-hour status/story, profile picture, display name, or other electronic file created, transmitted, received, stored, or shared by a User via VEXORA.</li>
+    <li><strong>2.12 "VX-ID"</strong> means the unique public-facing handle (formatted as <code>VX-</code> followed by 3 to 12 uppercase alphanumeric characters) used to discover contacts, exchange Message Requests, and initiate P2P transfers without disclosing any telephone number.</li>
+  </ul>
+
+  <h3>3. Strict Data Minimization: Zero Phone Numbers, Zero GPS Tracking, and Zero Server Payload Storage</h3>
+  <p><strong>3.1 Zero Mobile / Telephone Number Collection.</strong> VEXORA is deliberately designed to operate without telephone numbers. We do not request, collect, verify, store, index, or display your mobile phone number, SIM serial number (ICCID), IMEI, or carrier subscriber identity (IMSI). VEXORA does not access, scrape, upload, or harvest your device's native address book or SIM contact list.</p>
+  <p><strong>3.2 Zero Exact Location / GPS Collection.</strong> VEXORA does not request Android <code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, or <code>ACCESS_BACKGROUND_LOCATION</code> permissions. We do not collect GPS coordinates, cell-tower triangulation data, Bluetooth beacon locations, residential street addresses, or real-time movement telemetry. The sole geographical attribute associated with an Account is a User-selected <strong>Country</strong> label (e.g., "India"), voluntarily chosen at the macro-regional level solely for account context, currency alignment, and security alert display.</p>
+  <p><strong>3.3 Zero Server Storage of File Payloads &amp; Vault Contents.</strong> When Users transmit files through Nearby QR Transfer or Remote Direct Send (WebRTC P2P), file bytes stream directly from Sender to Receiver. Zero file bytes are uploaded to, archived on, or inspected by N-VORTEX servers. Similarly, files placed inside the AES-256-GCM Local Vault and <code>.vxbak</code> encrypted backups remain strictly on the User's local storage.</p>
+  <p><strong>3.4 Zero Plaintext Storage of Passwords or OTPs.</strong> Verification One-Time Passwords ("OTPs") generated by our backend are stored transiently in memory cache exclusively in salted cryptographic SHA-256 hash form and automatically expire after ten (10) minutes or upon verification/failure. Account credentials managed via Firebase Authentication are hashed and secured under Google Cloud infrastructure standards.</p>
+
+  <h3>4. Categories of Information Collected, Processed, or Stored Locally</h3>
+  <h4>4.1 Minimal Account &amp; Authentication Metadata (Server-Side)</h4>
+  <ul>
+    <li><strong>Verified Gmail Address:</strong> Used exclusively for account identity, 6-digit OTP authentication, password/PIN recovery, subscription activation receipts, 30-day account deletion notices, and automated security intrusion alerts.</li>
+    <li><strong>Display Name &amp; Unique VX-ID:</strong> User-chosen profile name and unique <code>VX-</code> identifier used to identify you to contacts and Message Request recipients.</li>
+    <li><strong>Country Selection (Region-Only):</strong> Macro-level country name selected manually by the User.</li>
+    <li><strong>Quota &amp; Lifecycle Timestamps:</strong> Server-enforced timestamps tracking: (a) daily OTP usage count and 24-hour rolling window start time (enforcing the strict <strong>10 OTPs per 24 hours</strong> limit); (b) last VX-ID modification timestamp (enforcing the strict <strong>1 change per 30 days</strong> cooldown); and (c) scheduled account deletion timestamp, if initiated (enforcing the <strong>30-day deletion grace period</strong>).</li>
+    <li><strong>Social Graph State:</strong> Lists of accepted friend VX-IDs, pending incoming Message Requests (including brief introductory preview text), and blocked VX-IDs necessary to enforce consent-based messaging and permanent blocks.</li>
+    <li><strong>Active Subscription Tier:</strong> Indicator of whether an Account holds <code>FREE 5GB</code>, <code>PREMIUM 15GB</code>, <code>PREMIUM 50GB</code>, or <code>PREMIUM 99GB</code> status, used to enforce transfer size caps and display Premium Crown Badges and highlighted display names.</li>
+  </ul>
+
+  <h4>4.2 Strictly Local On-Device Storage (Never Uploaded to N-VORTEX Servers)</h4>
+  <ul>
+    <li>Encrypted local chat histories, Saved Messages (Self-Chat private notes), starred messages, and message reactions;</li>
+    <li>AES-256-GCM encrypted Local Vault files and locally generated encryption keys;</li>
+    <li>Local 4-digit App Lock PIN, 4-digit Fake Decoy Vault PIN, Ghost Mode toggle state, Screenshot Alert/Block preference, theme/wallpaper/bubble color/font size customizations, auto-download toggles, and language preference;</li>
+    <li>User-exported <code>.vxbak</code> encrypted local backup archives and locally cached temporary media.</li>
+  </ul>
+
+  <h4>4.3 Ephemeral Signaling &amp; 24-Hour Story Metadata</h4>
+  <ul>
+    <li><strong>P2P Transfer Handshakes:</strong> Temporary transfer descriptors (sender VX-ID, receiver VX-ID, filename, file size text, WebRTC SDP offer/answer, and Pending/Accepted/Rejected state) are stored in short-lived cache (maximum 6 hours) and automatically purged thereafter. If a receiver taps <strong>Reject</strong>, zero file bytes ever leave the sender's device.</li>
+    <li><strong>24-Hour Status / Stories &amp; Viewer Logs:</strong> When a User posts a 24-hour story and other Users view it, VEXORA records viewer metadata (viewer VX-ID, viewer display name, viewer subscription tier, and view timestamp) to display the view counter and viewer list. All story viewer logs expire and delete automatically after twenty-four (24) hours.</li>
+  </ul>
+
+  <h4>4.4 Payment &amp; Subscription Verification Metadata (Razorpay Integration)</h4>
+  <p>When you purchase a Premium plan (<code>PREMIUM 15GB</code> at ₹99/month, <code>PREMIUM 50GB</code> at ₹249/month, or <code>PREMIUM 99GB</code> at ₹499/month) via our integrated <strong>Razorpay</strong> automated checkout, N-VORTEX creates a server-side order and stores only the <strong>Razorpay Order ID</strong>, <strong>Razorpay Payment ID</strong>, <strong>Plan Tier</strong>, <strong>Amount in INR</strong>, <strong>Verification Status</strong>, and <strong>Activation Timestamp</strong>. <strong>Zero Financial Credential Storage:</strong> N-VORTEX never collects, views, processes, or stores your UPI PIN, credit/debit card number, CVV, expiry date, netbanking password, bank account number, or wallet credentials. All sensitive financial inputs are handled directly by Razorpay Software Private Limited under PCI-DSS compliance and RBI payment aggregator guidelines.</p>
+
+  <h4>4.5 Security Shield &amp; Intrusion Telemetry</h4>
+  <p>To protect Accounts and the Platform from unauthorized access, brute-force attacks, payment tampering, or reverse engineering, VEXORA logs and transmits minimal security event notifications upon detection of: rooted/compromised Android environments (<code>su</code> binaries or Magisk paths), 5+ consecutive invalid 6-digit OTP attempts, exceeding 10 OTPs/24h, 3+ consecutive invalid App Lock PIN entries, tampered Razorpay HMAC signatures or amount mismatches, or initiation of a 30-day account deletion request. Automated alert emails are dispatched simultaneously to the affected User's verified Gmail address and the Platform Administrator (<code>xndave7@gmail.com</code>) containing only event category, Account/VX-ID, UTC timestamp, and Country-only region.</p>
+
+  <h3>5. Mandatory Technical Disclosure Regarding IP Addresses &amp; Peer-to-Peer Networking</h3>
+  <p><strong>5.1 No IP Logging by N-VORTEX.</strong> N-VORTEX does not intentionally capture, store, build profiles from, or sell User Internet Protocol ("IP") addresses in its application databases.</p>
+  <p><strong>5.2 Inherent Network Transport Reality (P2P &amp; Third-Party Infrastructure).</strong> Notwithstanding our zero-IP-logging policy, you expressly acknowledge and accept the technical architecture of TCP/IP and WebRTC networking: (a) cloud endpoints (Google Apps Script, Firebase, Razorpay, STUN/TURN) and ISPs inherently observe transient IP addresses for packet routing; (b) direct WebRTC P2P calls or Remote File Transfers exchange ICE candidates which may technically expose your transient network IP address to the connected peer unless you independently use a third-party VPN or strict relay-only routing; and (c) Nearby Mobile QR Transfers rely on local LAN IP addressing over shared Wi-Fi/Hotspot.</p>
+  <p><strong>5.3 Complete Assumption of Network Risk.</strong> N-VORTEX makes <strong>zero guarantee</strong> of absolute network-layer anonymity or invisibility against ISP logging, telecom interception, peer-side packet inspection, or WebRTC ICE discovery. Users requiring network-layer IP masking bear sole responsibility for using an independent VPN. N-VORTEX bears zero liability if any third party, peer, hacker, ISP, or authority determines your IP address or approximate region via network analysis.</p>
+
+  <h3>6. Dual Keyboard Architecture: VEXORA Incognito Keyboard vs. System / Third-Party Keyboards</h3>
+  <p><strong>6.1 User Choice &amp; Dual Mode.</strong> VEXORA provides both: (a) the built-in <strong>VEXORA Incognito Keyboard</strong> (disabling predictive learning, cloud sync, autocorrect logging, and clipboard suggestions); and (b) full user-selectable support for your phone's <strong>System or any Third-Party Keyboard (IME)</strong> (such as Gboard, Samsung Keyboard, SwiftKey, or regional Indic keyboards).</p>
+  <p><strong>6.2 Absolute Disclaimer for Third-Party Keyboards.</strong> If you choose to use your phone's native keyboard or any third-party keyboard within VEXORA, all typed keystrokes, emojis, clipboard entries, and voice-to-text data pass through that external keyboard's software before reaching VEXORA. N-VORTEX has zero ability to audit or disable telemetry, cloud backup, or keylogging by external keyboards or Android accessibility services. Your use of any external keyboard is strictly at your own sole risk, and N-VORTEX disclaims all resulting liability.</p>
+
+  <h3>7. Device Permissions Requested by VEXORA</h3>
+  <ul>
+    <li><strong>Internet &amp; Network/Wi-Fi State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>):</strong> Gmail OTP delivery, Razorpay verification, Message Requests, cloud signaling, and local Wi-Fi/Hotspot QR transfers.</li>
+    <li><strong>Camera (<code>CAMERA</code>):</strong> Activated strictly on User action for QR scanning, status photos, or WebRTC video calls.</li>
+    <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Activated strictly on User action for voice notes or audio/video calls.</li>
+    <li><strong>Media Storage (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>):</strong> Used strictly when you manually select files to transfer, attach to stories/profile, or lock inside AES-256 Local Vault.</li>
+    <li><strong>Screen Capture Detection (<code>DETECT_SCREEN_CAPTURE</code>):</strong> Powers Screenshot Alert/Block indicators inside private chats.</li>
+    <li><strong>Vibration (<code>VIBRATE</code>):</strong> Haptic feedback and security alerts.</li>
+  </ul>
+  <p>We <strong>never</strong> request Contacts, Call Logs, SMS, Fine/Coarse/Background GPS Location, or Calendar permissions.</p>
+
+  <h3>8. Purposes and Legal Bases of Data Processing</h3>
+  <p>N-VORTEX processes minimal metadata strictly for: (1) Authentication &amp; Account Integrity (6-digit Gmail OTPs, 10 OTP/24h quota, unique VX-ID mapping); (2) Core Communication &amp; Transfer Routing (VX-ID lookup, Message Requests Accept/Block, ephemeral WebRTC handshakes, 24h story views); (3) Automated Razorpay Subscription Fulfillment (order creation, HMAC/API verification, Premium Badges); (4) Platform Security &amp; Anti-Fraud Enforcement (root/tamper, brute-force, signature checks, intrusion alerts); and (5) Legal Compliance &amp; Defense of Rights. Legal bases under DPDP Act 2023 and GDPR include Consent, Contractual Necessity, Legitimate Uses/Security, and Legal Obligation.</p>
+
+  <h3>9. Third-Party Sub-Processors and External Infrastructure</h3>
+  <ul>
+    <li><strong>Google LLC (Google Apps Script, Gmail Mail Service, Google Cloud / Firebase Authentication &amp; Firestore):</strong> Backend execution, OTP &amp; alert emails, authentication, and real-time sync.</li>
+    <li><strong>Razorpay Software Private Limited:</strong> Automated UPI, card, netbanking, and wallet checkout and verification for Premium plans.</li>
+    <li><strong>Advertising Partners (Free Tier Only):</strong> Optional rewarded ads on the <code>FREE 5GB</code> tier only; paid Premium tiers are 100% ad-free.</li>
+    <li><strong>WebRTC STUN / TURN Relay Providers:</strong> NAT traversal assistance for encrypted P2P sessions.</li>
+  </ul>
+  <p>N-VORTEX never sells, rents, or trades Personal Data to data brokers. N-VORTEX disclaims all liability for outages, breaches, or policy actions occurring within third-party infrastructure.</p>
+
+  <h3>10. Data Retention, Auto-Purge Lifecycles &amp; 30-Day Account Deletion Grace Period</h3>
+  <ul>
+    <li><strong>6-Digit OTP Hashes:</strong> Expire automatically after 10 minutes or immediately upon verification / 5 failed attempts.</li>
+    <li><strong>Remote P2P Signaling Handshakes:</strong> Expire automatically within 6 hours.</li>
+    <li><strong>24-Hour Stories &amp; Viewer Logs:</strong> Expire and purge automatically after 24 hours.</li>
+    <li><strong>30-Day Account Deletion Grace Period:</strong> Users may initiate deletion from <em>Profile &rarr; Delete Account (30-Day Grace Period)</em>. Accounts remain recoverable via <em>Cancel Scheduled Account Deletion</em> for 30 calendar days, after which automated server routines permanently erase VX-ID mappings, email bindings, friends, requests, blocks, plan status, and OTP logs. Users must clear app data or uninstall VEXORA to wipe local on-device chats, AES-256 Vault files, and <code>.vxbak</code> backups. Minimal Razorpay payment audit records may be retained strictly as required by Indian tax/accounting/anti-fraud laws.</li>
+  </ul>
+
+  <h3>11. Security Measures, Cryptographic Limits &amp; Technical Impossibility of Decryption</h3>
+  <p>N-VORTEX deploys release-build Dart code obfuscation, AES-256-GCM local encryption, SHA-256 OTP hashing, constant-time HMAC-SHA256 Razorpay verification, Android <code>FLAG_SECURE</code> / screen-capture hooks, strict OTP rate limits, and automated root/brute-force intrusion alerts. However, <strong>no software or transmission over the Internet is 100% impenetrable</strong> against zero-day exploits, compromised devices, physical theft, or external cameras. Because AES-256 Local Vault keys and local chat data never leave your device, N-VORTEX holds zero master keys or backdoors, cannot recover lost local vault data, and in any lawful inquiry can produce only the minimal server metadata actually in its possession.</p>
+
+  <h3>12. User Rights, Children's Privacy &amp; International Data Transfers</h3>
+  <p><strong>12.1 Statutory Rights (DPDP Act 2023):</strong> Subject to Gmail verification, you may request access to your minimal server metadata, correct profile details (subject to the 30-day VX-ID cooldown), initiate 30-day Account deletion, withdraw consent by uninstalling, or submit a grievance to <code>xndave7@gmail.com</code>.</p>
+  <p><strong>12.2 Strict 18+ Age Requirement:</strong> VEXORA is intended exclusively for adults aged <strong>18 years and older</strong> competent to contract under Section 11 of the Indian Contract Act, 1872. Accounts discovered to belong to minors without verifiable parental consent under Section 9 of the DPDP Act, 2023 will be terminated immediately without refund.</p>
+  <p><strong>12.3 Cross-Border Cloud Routing &amp; Law Enforcement:</strong> Minimal signaling/email metadata may transit global Google/Firebase/Razorpay servers. N-VORTEX reserves the right to disclose minimal server metadata actually held if required by valid Indian court orders, warrants, notices under Section 94 BNSS, Section 69 IT Act, or to prevent imminent physical harm, CSAM, terrorism, or payment fraud.</p>
+</section>
+
+
+<section class="glass-card" id="grievance">
+  <h2>28. Statutory Grievance Redressal Officer &amp; Official Contact (IT Rules 2021 &amp; DPDP Act 2023)</h2>
+  <p>In compliance with Rule 3(2) of the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 and the Digital Personal Data Protection Act, 2023, Users, rightsholders, payment customers, and lawful authorities may contact our designated Grievance Officer:</p>
+  <ul>
+    <li><strong>Business / Brand Name:</strong> N-VORTEX (Product: VEXORA)</li>
+    <li><strong>Grievance Officer &amp; Proprietor:</strong> Navin Dave</li>
+    <li><strong>Designation:</strong> Grievance Redressal Officer &amp; Founder — VEXORA Platform</li>
+    <li><strong>Official Email:</strong> <a href="mailto:xndave7@gmail.com">xndave7@gmail.com</a></li>
+    <li><strong>Operating Region / Jurisdiction:</strong> Gujarat, Republic of India</li>
+    <li><strong>Acknowledgment Timeline:</strong> Within 24 hours of receiving a valid written complaint</li>
+    <li><strong>Resolution Timeline:</strong> Within 15 calendar days (and within 24–72 hours for urgent statutory requests regarding non-consensual intimate imagery or CSAM under IT Rules 2021)</li>
+  </ul>
+  <p><strong>Mandatory Grievance Details:</strong> Include (1) your full name and verifiable email; (2) the relevant VX-ID, Razorpay Order/Payment ID, or timestamp; (3) factual description &amp; screenshots; and (4) a good-faith accuracy declaration.</p>
+</section>
+
+
+  </main>
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="refund.html">Cancellation, Refund &amp; Delivery Policy</a>
+      <a href="contact.html">Contact Us / Grievance Officer</a>
+    </div>
+    <div>&copy; 2026 N-VORTEX (Proprietor: Navin Dave). All Rights Reserved. | Gujarat, Republic of India | Support: <a href="mailto:xndave7@gmail.com">xndave7@gmail.com</a></div>
+  </footer>
+</body>
+</html>
